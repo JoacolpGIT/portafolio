@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Joaquin Lopez Portafolio</title>
 </head>
 <body>
@@ -31,17 +32,25 @@
     </header>
     <main class="main">
         <section id="presentacion-id" class="presentacion">
-            <h1 class="presentacion__h1">Hola, soy Joaquin</h1>
-            <h3 class="presentacion__h3">Portafolio programador</h3>
-            <img class="presentacion__imagen" src="resources/img/chicocompu.png">
-            <button class="presentacion__boton">Mas sobre mi</button>
-            <img class="presentacion__imagen" src="resources/img/git.png">
+            <div class="presentacion__vertical">
+                <h2 class="presentacion__h2">Hola, soy Joaquin</h2>
+                <h3 class="presentacion__h3">Portafolio programador</h3>
+                <div class="boton">
+                    <button class="presentacion__boton">
+                    Mas sobre mi
+                    <img class="presentacion__boton-icono" src="resources/img/git.png" alt="GitHub">
+                </button>
+                </div>
+            </div>
+                <div class="presentacion__horizontal">
+                    <img class="presentacion__imagen" src="resources/img/chicocompu.png">
+            </div>
         </section>
 
         <section id="sobremi-id" class="sobremi">
-            <h2 class="sobremi__h2">Joaquin Lopez</h2>
+            <h2 class="sobremi__h2--grey">Joaquin Lopez</h2>
             <h3 class="sobremi__h3">Soy Joaquin Lopez y estoy aprendiendo a programar en Kodland. Realize 2 cursos de Python y 1 de Diseño Web.</h3>
-            <h2 class="sobremi__h2">Redes Sociales</h2>
+            <h2 class="sobremi__h2--black">Redes Sociales</h2>
             <ul class="sobremi__lista">
                 <li class="sobremi__item">
                     <a class="sobremi__link" href="">
@@ -62,9 +71,11 @@
         </section>
 
         <section id="portafolio-id" class="portafolio">
-            <h2 class="protafolio__h2 portafolio__h2--black">Mi</h2>
-            <h2 class="portafolio__h2 portafolio__h2--grey">Portafolio</h2>
-            <h3 class="portafolio__h3">Algunos de los trabajos que realize</h3>
+            <div class="portafolio__titulo">
+                <h2 class="portafolio__h2 portafolio__h2--black">Mi</h2>
+                <h2 class="portafolio__h2 portafolio__h2--grey">Portafolio</h2>
+                <h3 class="portafolio__h3">Algunos de los trabajos que realize</h3>
+            </div>
             <ul class="portafolio__lista">
                 <li class="portafolio__item">
                     <img class="portafolio__imagen" src="resources/img/proyecto1.png">
@@ -72,8 +83,8 @@
                 <li class="portafolio__item">
                     <img class="portafolio__imagen" src="resources/img/proyecto2.png">
                 </li>
-                <li class="portafolio__item">
-                    <img class="portafolio__imagen" src="resources/img/proyecto3.png">
+                <li id="portafolio__item--doble" class="portafolio__item">
+                    <img id="portafolio__imagen--doble" class="portafolio__imagen" src="resources/img/proyecto3.png">
                 </li>
                 <li class="portafolio__item">
                     <img class="portafolio__imagen" src="resources/img/proyecto4.png">
@@ -85,43 +96,55 @@
         </section>
 
         <section id="tecnologias-id" class="tecnologias">
-            <h2 class="tecnologias__h2 tecnologias__h2--black">Mis</h2>
-            <h2 class="tecnologias__h2 tecnologias__h2--grey">Tecnologias</h2>
-            <h3 class="tecnologias__h3">
+            <div class="tecnologias__titulo">
+                <h2 class="tecnologias__h2 tecnologias__h2--black">Mis</h2>
+                <h2 class="tecnologias__h2 tecnologias__h2--grey">Tecnologias</h2>
+            </div>
+
+            <div class="tecnologias__utilizo">
+                <h3 class="tecnologias__h3">
                 Tecnologias
                 que utilizo
-            </h3>
-            <ul class="tecnologias__lista">
-                <li class="tecnologias__item">
-                    <img class="tecnologias__img" src="resources/img/css.png">
-                </li>
-                <li class="tecnologias__item">
-                    <img class="tecnologias__img" src="resources/img/python.png">
-                </li>
-                <li class="tecnologias__item">
-                    <img class="tecnologias__img" src="resources/img/html.png">
-                </li>
-            </ul>
-            <h3 class="tecnologias__h3">
-                Tecnologias
-                Aprendiendo
-            </h3>
-            <ul class="tecnologias__lista">
-                <li class="tecnologias__item">
-                    <img class="tecnologias__img" src="resources/img/js.png">
-                </li>
-            </ul>
+                </h3>
+                <div class="tecnologias__utilizo-imagenes">
+                    <ul class="tecnologias__lista">
+                        <li class="tecnologias__item">
+                            <img class="tecnologias__img" src="resources/img/css.png">
+                        </li>
+                        <li class="tecnologias__item">
+                            <img class="tecnologias__img" src="resources/img/python.png">
+                        </li>
+                        <li class="tecnologias__item">
+                            <img class="tecnologias__img" src="resources/img/html.png">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="tecnologias__aprendiendo">
+                <h3 class="tecnologias__h3">
+                    Tecnologias
+                    Aprendiendo
+                </h3>
+                <div class="tecnologias__aprendiendo--imagenes">
+                    <ul class="tecnologias__lista">
+                        <li class="tecnologias__item">
+                            <img class="tecnologias__img" src="resources/img/js.png">
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
         <section id="experiencia-id" class="experiencia">
-            <h2>Experiencia</h2>
-
+            <div class="experiencia__div--h2">
+                <h2 class="experiencia__h2">Experiencia</h2>
+            </div>
             <ul class="experiencia__lista">
                 <li class="experiencia__item">
                     <h3 class="experiencia__h3">Python</h3>
                     <p class="experiencia__p">Mi primer curso de kodland donde aprendi lo basico de python como el uso del if, variables, bucles y para aprender lo primero de la programacion</p>
                 </li>
-                <li class="experiencia__item">
+                <li class="experiencia__item--grey">
                     <h3 class="experiencia__h3">Python Pro</h3>
                     <p class="experiencia__p">Curso de Python donde aprendi cosas mas complicadas como formularios, base de datos, creacion de juegos y paginas.</p>
                 </li>
@@ -133,15 +156,16 @@
         </section>
     </main>
     <footer class="footer">
+        <h2 class="footer__h2">Contactame</h2>
         <ul class="footer__lista">
             <li class="footer__item">
-                <a class="footer__link" href="">Instagram</a>
+                <a class="footer__link" href="https://www.instagram.com/">Instagram</a>
             </li>
             <li class="footer__item">
-                <a class="footer__link" href="">Tiktok</a>
+                <a class="footer__link" href="https://www.tiktok.com/">Tiktok</a>
             </li>
             <li class="footer__item">
-                <a class="footer__link" href="">Github</a>
+                <a class="footer__link" href="https://github.com/">Github</a>
             </li>
         </ul>
         <p class="footer__parrafo">Desarrollado por Joaquin Lopez · Estudiante de Programación y Diseño Web · 2026</p>
